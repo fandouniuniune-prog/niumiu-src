@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.92/jar/spider.png;md5;85786da0aa56c68a6c682782a68d0518",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.93/jar/spider.png;md5;85786da0aa56c68a6c682782a68d0518",
   "sites": [
     {
       "key": "LG_sikv4k",
@@ -60,6 +60,43 @@
       "filterable": 1,
       "logo": "https://niumiu-src.pages.dev/logo-512.png",
       "icon": "https://niumiu-src.pages.dev/logo-512.png"
+    }
+  ],
+  "lives": [
+    {
+      "name": "国内IPTV",
+      "url": "https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/m3u/itv.m3u",
+      "group": "国内"
+    },
+    {
+      "name": "国内IPTV简版",
+      "url": "https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/m3u/index.m3u",
+      "group": "国内"
+    },
+    {
+      "name": "IPv6专线",
+      "url": "https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/m3u/ipv6.m3u",
+      "group": "国内"
+    },
+    {
+      "name": "IPTV-CN",
+      "url": "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/cn.m3u",
+      "group": "国内"
+    },
+    {
+      "name": "香港",
+      "url": "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/hk.m3u",
+      "group": "港澳台"
+    },
+    {
+      "name": "台湾",
+      "url": "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/tw.m3u",
+      "group": "港澳台"
+    },
+    {
+      "name": "YueChan综合",
+      "url": "https://cdn.jsdelivr.net/gh/YueChan/Live@main/IPTV.m3u",
+      "group": "综合"
     }
   ]
 }
