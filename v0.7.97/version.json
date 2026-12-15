@@ -1,6 +1,6 @@
 {
-  "version": "v0.7.95",
-  "builtAt": "2026-12-15 19:37:13 CST",
+  "version": "v0.7.97",
+  "builtAt": "2026-12-15 22:52:08 CST",
   "apiPath": "/s7h2k9p4/api.json",
   "sites": 5,
   "pySources": 2,
@@ -8,7 +8,7 @@
     {
       "key": "niuniu",
       "name": "幼稚鬼-独播影视",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.95/cat/niuniu/index.js",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.97/cat/niuniu/index.js",
       "md5": "678cd2a46fb037dc8cf90c00d0d7651c",
       "bytes": 16497,
       "cfgMd5": ""
@@ -16,7 +16,7 @@
     {
       "key": "jqq",
       "name": "幼稚鬼-剧圈圈",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.95/cat/jqq/index.js",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.97/cat/jqq/index.js",
       "md5": "3e9db13333b7ed0696d19e89ea8cfee8",
       "bytes": 22409,
       "cfgMd5": ""
@@ -24,9 +24,9 @@
     {
       "key": "server",
       "name": "幼稚鬼-全集",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.95/cat/server/index.js",
-      "md5": "83bec314c40f093b4b3016d32751fa6b",
-      "bytes": 1694363,
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.97/cat/server/index.js",
+      "md5": "a093be5a1af883a5a3d0d432286efe9d",
+      "bytes": 1700996,
       "cfgMd5": "431bcda434df85632446682a9e445399"
     }
   ],
