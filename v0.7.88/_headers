@@ -1,0 +1,10 @@
+/*
+  Cache-Control: public, max-age=600
+
+/s7h2k9p4/*
+  Cache-Control: no-cache
+  Access-Control-Allow-Origin: *
+
+/cat/*
+  Cache-Control: no-cache
+  Access-Control-Allow-Origin: *

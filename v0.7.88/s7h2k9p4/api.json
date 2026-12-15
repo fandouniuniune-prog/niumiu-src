@@ -1,0 +1,65 @@
+{
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.88/jar/spider.png;md5;85786da0aa56c68a6c682782a68d0518",
+  "sites": [
+    {
+      "key": "LG_sikv4k",
+      "name": "幼稚鬼-4K影视",
+      "type": 3,
+      "api": "csp_SiKv4K",
+      "group": "4K专区",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "logo": "https://niumiu-src.pages.dev/logo-512.png",
+      "icon": "https://niumiu-src.pages.dev/logo-512.png"
+    },
+    {
+      "key": "LG_hellosht",
+      "name": "幼稚鬼-K1影院",
+      "type": 3,
+      "api": "csp_Hellosht",
+      "group": "综合影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "logo": "https://niumiu-src.pages.dev/logo-512.png",
+      "icon": "https://niumiu-src.pages.dev/logo-512.png"
+    },
+    {
+      "key": "LG_duanjudaquan",
+      "name": "幼稚鬼-短剧大全",
+      "type": 3,
+      "api": "csp_DuanJuDaQuan",
+      "group": "短剧",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "logo": "https://niumiu-src.pages.dev/logo-512.png",
+      "icon": "https://niumiu-src.pages.dev/logo-512.png"
+    },
+    {
+      "key": "LG_cctv",
+      "name": "幼稚鬼-央视网",
+      "type": 3,
+      "api": "csp_Cctv",
+      "group": "纪录片/电视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "logo": "https://niumiu-src.pages.dev/logo-512.png",
+      "icon": "https://niumiu-src.pages.dev/logo-512.png"
+    },
+    {
+      "key": "jqq",
+      "name": "幼稚鬼-剧圈圈",
+      "type": 3,
+      "api": "csp_Jqq",
+      "group": "综合影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "logo": "https://niumiu-src.pages.dev/logo-512.png",
+      "icon": "https://niumiu-src.pages.dev/logo-512.png"
+    }
+  ]
+}
