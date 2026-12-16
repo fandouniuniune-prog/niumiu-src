@@ -1,6 +1,6 @@
 {
-  "version": "v0.7.101",
-  "builtAt": "2026-12-16 13:01:05 CST",
+  "version": "v0.7.102",
+  "builtAt": "2026-12-16 15:38:39 CST",
   "apiPath": "/s7h2k9p4/api.json",
   "sites": 5,
   "pySources": 2,
@@ -25,8 +25,8 @@
       "key": "server",
       "name": "幼稚鬼-全集",
       "url": "https://ghfast.top/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/latest/cat/server/index.js",
-      "md5": "20f30178766803d107646108371dbd72",
-      "bytes": 1653153,
+      "md5": "5bd47a8dcef943ee054a69b04671241f",
+      "bytes": 1659986,
       "cfgMd5": "431bcda434df85632446682a9e445399"
     }
   ],
