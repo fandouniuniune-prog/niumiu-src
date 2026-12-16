@@ -342,6 +342,15 @@
       "filterable": 1
     },
     {
+      "key": "nodejs_kanjuai",
+      "name": "幼稚鬼-自建·看剧AI",
+      "type": 3,
+      "api": "/spider/kanjuai/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "nodejs_panbox",
       "name": "幼稚鬼-panbox",
       "type": 3,
