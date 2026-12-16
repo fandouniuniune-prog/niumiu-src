@@ -97,6 +97,26 @@
       "name": "YueChan综合",
       "url": "https://cdn.jsdelivr.net/gh/YueChan/Live@main/IPTV.m3u",
       "group": "综合"
+    },
+    {
+      "name": "虎牙轮播",
+      "url": "https://sub.ottiptv.cc/huyayqk.m3u",
+      "group": "平台轮播"
+    },
+    {
+      "name": "斗鱼轮播",
+      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+      "group": "平台轮播"
+    },
+    {
+      "name": "哔哩轮播",
+      "url": "https://sub.ottiptv.cc/bililive.m3u",
+      "group": "平台轮播"
+    },
+    {
+      "name": "YY轮播",
+      "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+      "group": "平台轮播"
     }
   ]
 }
