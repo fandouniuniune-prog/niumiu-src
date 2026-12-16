@@ -1,8 +1,8 @@
 {
-  "version": "v0.7.105",
-  "builtAt": "2026-12-16 20:06:51 CST",
+  "version": "v0.7.106",
+  "builtAt": "2026-12-16 20:21:03 CST",
   "apiPath": "/s7h2k9p4/api.json",
-  "sites": 5,
+  "sites": 47,
   "pySources": 2,
   "catJs": [
     {

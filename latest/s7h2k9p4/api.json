@@ -60,6 +60,391 @@
       "filterable": 1,
       "logo": "https://niumiu-src.pages.dev/logo-512.png",
       "icon": "https://niumiu-src.pages.dev/logo-512.png"
+    },
+    {
+      "key": "nodejs_t4",
+      "name": "幼稚鬼-t4",
+      "type": 3,
+      "api": "/spider/t4/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_xgcartoon",
+      "name": "幼稚鬼-xgcartoon",
+      "type": 3,
+      "api": "/spider/xgcartoon/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_douban",
+      "name": "幼稚鬼-douban",
+      "type": 3,
+      "api": "/spider/douban/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_live",
+      "name": "幼稚鬼-live",
+      "type": 3,
+      "api": "/spider/live/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_livecn",
+      "name": "幼稚鬼-livecn",
+      "type": 3,
+      "api": "/spider/livecn/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_push",
+      "name": "幼稚鬼-push",
+      "type": 4,
+      "api": "/spider/push/4",
+      "group": "推送",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_gulu",
+      "name": "幼稚鬼-咕噜咕噜",
+      "type": 3,
+      "api": "/spider/gulu/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_niuniu_duboku",
+      "name": "幼稚鬼-牛牛源┃独播影视",
+      "type": 3,
+      "api": "/spider/niuniu_duboku/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_jqq",
+      "name": "幼稚鬼-牛牛源┃剧圈圈",
+      "type": 3,
+      "api": "/spider/jqq/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_dmbus",
+      "name": "幼稚鬼-自建·动漫巴士",
+      "type": 3,
+      "api": "/spider/dmbus/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_huya",
+      "name": "幼稚鬼-自建·虎牙直播",
+      "type": 3,
+      "api": "/spider/huya/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_douyu",
+      "name": "幼稚鬼-自建·斗鱼直播",
+      "type": 3,
+      "api": "/spider/douyu/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_wencai",
+      "name": "幼稚鬼-自建·文采",
+      "type": 3,
+      "api": "/spider/wencai/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_bilibili",
+      "name": "幼稚鬼-自建·哔哩哔哩",
+      "type": 3,
+      "api": "/spider/bilibili/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_biliys",
+      "name": "幼稚鬼-自建·哔哩影视",
+      "type": 3,
+      "api": "/spider/biliys/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_bilixiqu",
+      "name": "幼稚鬼-自建·哔哩戏曲",
+      "type": 3,
+      "api": "/spider/bilixiqu/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_biliych",
+      "name": "幼稚鬼-自建·哔哩音乐",
+      "type": 3,
+      "api": "/spider/biliych/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_animegongheguo",
+      "name": "幼稚鬼-自建·动漫共和国",
+      "type": 3,
+      "api": "/spider/animegongheguo/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_kunyu77",
+      "name": "幼稚鬼-kunyu77",
+      "type": 3,
+      "api": "/spider/kunyu77/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_auete",
+      "name": "幼稚鬼-自建·Auete影视",
+      "type": 3,
+      "api": "/spider/auete/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_banlan",
+      "name": "幼稚鬼-摆烂4K",
+      "type": 3,
+      "api": "/spider/banlan/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_changzhang",
+      "name": "幼稚鬼-厂长影视",
+      "type": 3,
+      "api": "/spider/changzhang/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_kankanya",
+      "name": "幼稚鬼-自建·看看鸭",
+      "type": 3,
+      "api": "/spider/kankanya/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_qiwu",
+      "name": "幼稚鬼-自建·七五影视",
+      "type": 3,
+      "api": "/spider/qiwu/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_dduotv",
+      "name": "幼稚鬼-自建·多多影视",
+      "type": 3,
+      "api": "/spider/dduotv/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_hnzy",
+      "name": "幼稚鬼-自建·红牛资源",
+      "type": 3,
+      "api": "/spider/hnzy/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_mdzy",
+      "name": "幼稚鬼-自建·魔都资源",
+      "type": 3,
+      "api": "/spider/mdzy/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_okzy",
+      "name": "幼稚鬼-自建·OK资源",
+      "type": 3,
+      "api": "/spider/okzy/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_sdzy",
+      "name": "幼稚鬼-自建·闪电资源",
+      "type": 3,
+      "api": "/spider/sdzy/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_xlkk",
+      "name": "幼稚鬼-自建·小鹿快看",
+      "type": 3,
+      "api": "/spider/xlkk/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_xingya",
+      "name": "幼稚鬼-自建·星芽",
+      "type": 3,
+      "api": "/spider/xingya/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_panbox",
+      "name": "幼稚鬼-panbox",
+      "type": 3,
+      "api": "/spider/panbox/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_yqs",
+      "name": "幼稚鬼-「直」一起刷",
+      "type": 3,
+      "api": "/spider/yqs/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_alist",
+      "name": "幼稚鬼-alist",
+      "type": 40,
+      "api": "/spider/alist/40",
+      "group": "网盘",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_quark",
+      "name": "幼稚鬼-quark",
+      "type": 40,
+      "api": "/spider/quark/40",
+      "group": "网盘",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_ali",
+      "name": "幼稚鬼-ali",
+      "type": 40,
+      "api": "/spider/ali/40",
+      "group": "网盘",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_uc",
+      "name": "幼稚鬼-uc",
+      "type": 40,
+      "api": "/spider/uc/40",
+      "group": "网盘",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_y115",
+      "name": "幼稚鬼-y115",
+      "type": 40,
+      "api": "/spider/y115/40",
+      "group": "网盘",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_pans",
+      "name": "幼稚鬼-pans",
+      "type": 40,
+      "api": "/spider/pans/40",
+      "group": "网盘",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_musicaiwy",
+      "name": "幼稚鬼-自建·小易音乐",
+      "type": 31,
+      "api": "/spider/musicaiwy/31",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs___xpath",
+      "name": "幼稚鬼-__xpath",
+      "type": 3,
+      "api": "/spider/__xpath/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs___cms",
+      "name": "幼稚鬼-__cms",
+      "type": 3,
+      "api": "/spider/__cms/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "lives": [
