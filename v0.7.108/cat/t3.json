@@ -1,0 +1,151 @@
+{
+  "builtAt": "2026-12-16 22:33:54 CST",
+  "version": "v0.7.108",
+  "note": "DsPlayer「设置-源管理-接口配置-添加接口」填 url；TVBox/海阔 填 .md5 亦可",
+  "sources": [
+    {
+      "key": "niuniu",
+      "name": "幼稚鬼-独播影视",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/niuniu/index.js",
+      "md5": "678cd2a46fb037dc8cf90c00d0d7651c",
+      "bytes": 16497,
+      "cfgMd5": ""
+    },
+    {
+      "key": "jqq",
+      "name": "幼稚鬼-剧圈圈",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/jqq/index.js",
+      "md5": "3e9db13333b7ed0696d19e89ea8cfee8",
+      "bytes": 22409,
+      "cfgMd5": ""
+    },
+    {
+      "key": "xingya",
+      "name": "幼稚鬼-星芽",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/xingya/index.js",
+      "md5": "be118aefee4f020be0b3feba87c5a41d",
+      "bytes": 111628,
+      "cfgMd5": ""
+    },
+    {
+      "key": "xlkk",
+      "name": "幼稚鬼-小鹿快看",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/xlkk/index.js",
+      "md5": "c6fdcfcdd7907ef839e7a3534dee8378",
+      "bytes": 111596,
+      "cfgMd5": ""
+    },
+    {
+      "key": "live",
+      "name": "幼稚鬼-直播轮播",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/live/index.js",
+      "md5": "9c5ede756e5097fa5d7825571bdd3f72",
+      "bytes": 36774,
+      "cfgMd5": ""
+    },
+    {
+      "key": "livecn",
+      "name": "幼稚鬼-直播CN",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/livecn/index.js",
+      "md5": "4ed9fea33f9ba522d0518c027f7baf47",
+      "bytes": 35957,
+      "cfgMd5": ""
+    },
+    {
+      "key": "dmbus",
+      "name": "幼稚鬼-动漫巴士",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/dmbus/index.js",
+      "md5": "e62d22df8e8b8b56b0810d6b9f560307",
+      "bytes": 334661,
+      "cfgMd5": ""
+    },
+    {
+      "key": "xgcartoon",
+      "name": "幼稚鬼-西瓜卡通",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/xgcartoon/index.js",
+      "md5": "cd58744491e09d676e44870a45cf07eb",
+      "bytes": 344972,
+      "cfgMd5": ""
+    },
+    {
+      "key": "douyu",
+      "name": "幼稚鬼-斗鱼直播",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/douyu/index.js",
+      "md5": "373eb021b4af6b0751bfaf190ac36305",
+      "bytes": 112358,
+      "cfgMd5": ""
+    },
+    {
+      "key": "auete",
+      "name": "幼稚鬼-Auete影视",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/auete/index.js",
+      "md5": "a9a4433c033352ab135004ba632e8eda",
+      "bytes": 345265,
+      "cfgMd5": ""
+    },
+    {
+      "key": "changzhang",
+      "name": "幼稚鬼-厂长影视",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/changzhang/index.js",
+      "md5": "efa3c2e26e4a791449d1074e9544673d",
+      "bytes": 422120,
+      "cfgMd5": ""
+    },
+    {
+      "key": "dduotv",
+      "name": "幼稚鬼-多多影视",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/dduotv/index.js",
+      "md5": "536e812532815fd9657adc7ccdeb96c3",
+      "bytes": 38354,
+      "cfgMd5": ""
+    },
+    {
+      "key": "hnzy",
+      "name": "幼稚鬼-红牛资源",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/hnzy/index.js",
+      "md5": "31d9ee06b2c491f6f54fb01b869f6419",
+      "bytes": 50609,
+      "cfgMd5": ""
+    },
+    {
+      "key": "mdzy",
+      "name": "幼稚鬼-魔都资源",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/mdzy/index.js",
+      "md5": "bc561d3b075e81e3f13bdc08afddaa21",
+      "bytes": 50572,
+      "cfgMd5": ""
+    },
+    {
+      "key": "okzy",
+      "name": "幼稚鬼-OK资源",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/okzy/index.js",
+      "md5": "5aab7c78dd2d1186d1ab6e81f05017d0",
+      "bytes": 50645,
+      "cfgMd5": ""
+    },
+    {
+      "key": "sdzy",
+      "name": "幼稚鬼-闪电资源",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/sdzy/index.js",
+      "md5": "89265ce3be78f997576f6910765777d8",
+      "bytes": 50653,
+      "cfgMd5": ""
+    },
+    {
+      "key": "douban",
+      "name": "幼稚鬼-豆瓣",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/douban/index.js",
+      "md5": "f786fae903bce0156fad94df1ba94548",
+      "bytes": 330236,
+      "cfgMd5": ""
+    },
+    {
+      "key": "panbox",
+      "name": "幼稚鬼-panbox",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/niumiu-src/release/v0.7.108/cat/panbox/index.js",
+      "md5": "a42718922e61995afd9b9c060dc0472b",
+      "bytes": 135323,
+      "cfgMd5": ""
+    }
+  ]
+}
